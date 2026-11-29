@@ -6,5 +6,6 @@ public enum Archangel {
     THE_MOON,
     STRENGTH,
     JUDGEMENT,
-    THE_HANGED_ONE
+    THE_HANGED_ONE,
+    THE_WHEEL_OF_FORTUNE
 }

@@ -22,6 +22,21 @@ version = mod_version
 
 repositories {
     maven {
+        name = "TheIllusiveC4"
+        url = "https://maven.theillusivec4.top/"
+    }
+}
+
+dependencies {
+    // Compile against the Curios API without requiring it at runtime
+    compileOnly fg.deobf("top.theillusivec4.curios:curios-forge:1.16.5-4.0.8.1:api")
+
+    // Optional: include the full jar in your dev client/server for testing
+    runtimeOnly fg.deobf("top.theillusivec4.curios:curios-forge:1.16.5-4.0.8.1")
+}
+
+repositories {
+    maven {
         name = "Modrinth"
         url = "https://api.modrinth.com/maven"
         content {
